@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "uhr_analog_rein",
+  "name": "Uhr analog, schlicht",
+  "engine": 1,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "analog",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.9,
+          "stil": "striche",
+          "farbe": "foreground"
+        }
+      ]
+    }
+  ]
+}

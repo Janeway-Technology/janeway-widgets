@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "id": "uhr_digital",
+  "name": "Uhr",
+  "engine": 1,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.55,
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "mitte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 110
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.5,
+          "y": 0.42,
+          "groesse": 0.46,
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "mitte"
+        },
+        {
+          "typ": "datum",
+          "x": 0.5,
+          "y": 0.8,
+          "groesse": 0.13,
+          "format": "EEEE, d. MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "mitte"
+        }
+      ]
+    }
+  ]
+}

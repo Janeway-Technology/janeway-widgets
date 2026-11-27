@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "jahr",
+  "name": "Jahr",
+  "engine": 1,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "jahr",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.6,
+          "schrift": "nevan",
+          "farbe": "foreground"
+        }
+      ]
+    }
+  ]
+}

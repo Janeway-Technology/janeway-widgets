@@ -1,0 +1,107 @@
+{
+  "format": 1,
+  "id": "tag",
+  "name": "Tag auf einen Blick",
+  "engine": 1,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.55,
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "mitte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 110
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.07,
+          "y": 0.38,
+          "groesse": 0.38,
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.72,
+          "groesse": 0.12,
+          "format": "EEEE, d. MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "akku",
+          "x": 0.86,
+          "y": 0.5,
+          "groesse": 0.56,
+          "stil": "ring",
+          "schrift": "geist",
+          "farbe": "foreground"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.07,
+          "y": 0.2,
+          "groesse": 0.2,
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.36,
+          "groesse": 0.07,
+          "format": "EEEE, d. MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "monat",
+          "x": 0.5,
+          "y": 0.68,
+          "groesse": 0.5,
+          "breite": 0.86,
+          "hoehe": 0.5,
+          "schrift": "geist",
+          "farbe": "foreground"
+        },
+        {
+          "typ": "akku",
+          "x": 0.86,
+          "y": 0.22,
+          "groesse": 0.24,
+          "stil": "ring",
+          "schrift": "geist",
+          "farbe": "foreground"
+        }
+      ]
+    }
+  ]
+}

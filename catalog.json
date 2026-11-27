@@ -1,4 +1,109 @@
 {
   "format": 1,
-  "widgets": []
+  "widgets": [
+    {
+      "id": "uhr_digital",
+      "name": "Uhr",
+      "description": "Die Zeit in Nevan, ab 4×2 mit Datum.",
+      "path": "widgets/uhr_digital",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "uhr_gross",
+      "name": "Uhr groß",
+      "description": "Riesige Ziffern, oben klein der Tag.",
+      "path": "widgets/uhr_gross",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "uhr_analog",
+      "name": "Uhr analog",
+      "description": "Zifferblatt mit Punkten, breit mit Zeit und Datum daneben.",
+      "path": "widgets/uhr_analog",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "uhr_analog_rein",
+      "name": "Uhr analog, schlicht",
+      "description": "Nur Zeiger und Striche, nichts sonst.",
+      "path": "widgets/uhr_analog_rein",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "wortuhr",
+      "name": "Wortuhr",
+      "description": "„Es ist viertel nach drei“: die Zeit in Worten.",
+      "path": "widgets/wortuhr",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "datum",
+      "name": "Datum",
+      "description": "Tag groß, Wochentag darüber, breit mit Monat.",
+      "path": "widgets/datum",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "kalender_monat",
+      "name": "Monat",
+      "description": "Der ganze Monat, heute hervorgehoben.",
+      "path": "widgets/kalender_monat",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "weltzeit",
+      "name": "Weltzeit",
+      "description": "Hier, New York und Tokio.",
+      "path": "widgets/weltzeit",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "akku",
+      "name": "Akku",
+      "description": "Ladestand als Ring, breit als Balken.",
+      "path": "widgets/akku",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "jahr",
+      "name": "Jahr",
+      "description": "Wie viel vom Jahr schon vorbei ist.",
+      "path": "widgets/jahr",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "signet",
+      "name": "Signet",
+      "description": "Der Janeway-Kopf als Punktraster, breit mit Schriftzug.",
+      "path": "widgets/signet",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "uhr_signet",
+      "name": "Uhr mit Signet",
+      "description": "Kopf links, Zeit und Datum rechts.",
+      "path": "widgets/uhr_signet",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "tag",
+      "name": "Tag auf einen Blick",
+      "description": "Zeit, Datum, Akku und Jahr in einem.",
+      "path": "widgets/tag",
+      "engine": 1,
+      "version": "1.0.0"
+    }
+  ]
 }

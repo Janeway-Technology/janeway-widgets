@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "id": "uhr_analog",
+  "name": "Uhr analog",
+  "engine": 1,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "analog",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.86,
+          "stil": "punkte",
+          "farbe": "foreground"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 110
+      },
+      "elemente": [
+        {
+          "typ": "analog",
+          "x": 0.25,
+          "y": 0.5,
+          "groesse": 0.82,
+          "stil": "punkte",
+          "farbe": "foreground"
+        },
+        {
+          "typ": "zeit",
+          "x": 0.72,
+          "y": 0.44,
+          "groesse": 0.34,
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "mitte"
+        },
+        {
+          "typ": "datum",
+          "x": 0.72,
+          "y": 0.74,
+          "groesse": 0.12,
+          "format": "EEE, d. MMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "mitte"
+        }
+      ]
+    }
+  ]
+}

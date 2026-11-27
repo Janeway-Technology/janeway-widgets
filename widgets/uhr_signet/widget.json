@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "id": "uhr_signet",
+  "name": "Uhr mit Signet",
+  "engine": 1,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.55,
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "mitte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 110
+      },
+      "elemente": [
+        {
+          "typ": "signet",
+          "x": 0.2,
+          "y": 0.5,
+          "groesse": 0.86
+        },
+        {
+          "typ": "zeit",
+          "x": 0.66,
+          "y": 0.44,
+          "groesse": 0.38,
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "mitte"
+        },
+        {
+          "typ": "datum",
+          "x": 0.66,
+          "y": 0.76,
+          "groesse": 0.12,
+          "format": "EEEE, d. MMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "mitte"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "id": "kalender_monat",
+  "name": "Monat",
+  "engine": 1,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.5,
+          "y": 0.26,
+          "groesse": 0.15,
+          "format": "MMM",
+          "schrift": "geist",
+          "farbe": "primary",
+          "ausrichtung": "mitte"
+        },
+        {
+          "typ": "datum",
+          "x": 0.5,
+          "y": 0.66,
+          "groesse": 0.5,
+          "format": "d",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "mitte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 160,
+        "hoehe": 160
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.08,
+          "y": 0.11,
+          "groesse": 0.08,
+          "format": "MMMM yyyy",
+          "schrift": "geist",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "monat",
+          "x": 0.5,
+          "y": 0.58,
+          "groesse": 0.78,
+          "breite": 0.88,
+          "hoehe": 0.74,
+          "schrift": "geist",
+          "farbe": "foreground"
+        }
+      ]
+    }
+  ]
+}

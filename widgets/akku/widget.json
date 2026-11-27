@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "akku",
+  "name": "Akku",
+  "engine": 1,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "akku",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.78,
+          "stil": "ring",
+          "schrift": "nevan",
+          "farbe": "foreground"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 80
+      },
+      "elemente": [
+        {
+          "typ": "akku",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.5,
+          "stil": "balken",
+          "schrift": "nevan",
+          "farbe": "foreground"
+        }
+      ]
+    }
+  ]
+}

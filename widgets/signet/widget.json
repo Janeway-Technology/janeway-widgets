@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "id": "signet",
+  "name": "Signet",
+  "engine": 1,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "signet",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.82
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 110
+      },
+      "elemente": [
+        {
+          "typ": "signet",
+          "x": 0.24,
+          "y": 0.5,
+          "groesse": 0.86
+        },
+        {
+          "typ": "text",
+          "x": 0.52,
+          "y": 0.56,
+          "groesse": 0.22,
+          "wert": "JANEWAY",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        }
+      ]
+    }
+  ]
+}

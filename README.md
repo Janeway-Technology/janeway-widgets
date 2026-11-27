@@ -21,10 +21,30 @@ Widgets für den Startbildschirm, geliefert von Jane on Android (später Jane on
 
 | Phase | Inhalt | Stand |
 |---|---|---|
-| 1 | Jane on Android in Module gegliedert | in Arbeit |
-| 2 | Widget-Engine, Uhr in drei Varianten, Material deckend, transparent, Frosted Glass, Liquid Glass | geplant |
+| 1 | Jane on Android in Module gegliedert | fertig (0.4.26) |
+| 2 | Widget-Engine, 13 Widgets ohne Kontodaten, Material deckend, transparent, Frosted Glass, Liquid Glass | in Arbeit |
 | 3 | Lesezugang je Gerät, dann Weather, Calendar, Tasks, Contacts | geplant |
 | 4 | Messenger | geplant |
+
+## Widgets
+
+| Widget | Was es zeigt |
+|---|---|
+| Uhr | Die Zeit in Nevan, ab 4×2 mit Datum |
+| Uhr groß | Riesige Ziffern, oben klein der Tag |
+| Uhr analog | Zifferblatt mit Punkten, breit mit Zeit und Datum daneben |
+| Uhr analog, schlicht | Nur Zeiger und Striche |
+| Wortuhr | „Es ist viertel nach drei“ |
+| Datum | Tag groß, Wochentag darüber |
+| Monat | Der ganze Monat, heute hervorgehoben |
+| Weltzeit | Berlin, New York, Tokio |
+| Akku | Ladestand als Ring oder Balken |
+| Jahr | Wie viel vom Jahr schon vorbei ist |
+| Signet | Der Janeway-Kopf als Punktraster, breit mit Schriftzug |
+| Uhr mit Signet | Kopf links, Zeit und Datum rechts |
+| Tag auf einen Blick | Zeit, Datum, Akku, ab 4×4 mit Monat |
+
+Jedes Widget hat Stufen je Größe: kleiner gezogen zeigt es weniger, größer mehr.
 
 ## Themes
 
@@ -40,7 +60,7 @@ Ein Widget nimmt das in Jane on gewählte Theme, hell oder dunkel folgt dem Syst
 
 - **Größe frei ziehbar:** Je nach Größe zeigt ein Widget mehr oder weniger (Uhr 2×1 nur Zeit, 4×2 mit Datum und nächstem Termin), gezeichnet für die echte Pixelgröße.
 - **Material:** deckend, transparent, Frosted Glass, Liquid Glass. Ehrliche Grenze: Android lässt ein Widget den Hintergrund hinter sich nicht sehen, Glas wird deshalb nachgebildet (Tönung, Körnung, Kantenlicht), nicht echt weichgezeichnet.
-- **Format:** `catalog.json` mit `format` und `engine` wie bei [janeway-wallpapers](https://github.com/Janeway-Technology/janeway-wallpapers), je Widget ein Ordner mit `widget.json`. Die genaue Beschreibung folgt mit der Engine in Phase 2.
+- **Format:** `catalog.json` mit `format` und `engine` wie bei [janeway-wallpapers](https://github.com/Janeway-Technology/janeway-wallpapers), je Widget ein Ordner mit `widget.json` (Stufen nach Größe in dp, Elemente `zeit`, `datum`, `analog`, `wortuhr`, `monat`, `weltzeit`, `akku`, `jahr`, `signet`, `text`). Genaue Beschreibung: Plan `docs/superpowers/plans/2026-11-27-jane-on-android-widgets.md` in janeway-suite.
 
 ## Weiterführend
 
