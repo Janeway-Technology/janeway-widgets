@@ -1,3 +1,16 @@
+<!-- readme-kopf:anfang (erzeugt: dev/readme-kopf.py) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Janeway-Technology/.github/main/assets/wortmarken/janeway-widgets-dunkel.svg">
+    <img alt="Janeway Widgets" src="https://raw.githubusercontent.com/Janeway-Technology/.github/main/assets/wortmarken/janeway-widgets-hell.svg" width="440">
+  </picture>
+</p>
+
+<p align="center"><b>Widgets für Jane on Android und Linux: Uhr, Weather, Calendar, Tasks und mehr in Janeway-Themes, als reine Daten ohne App-Update</b></p>
+
+<p align="center"><a href="https://github.com/Janeway-Technology">Janeway Technology</a> › <a href="https://github.com/Janeway-Technology/janeway-suite">Janeway Suite</a> › Widgets</p>
+<!-- readme-kopf:ende -->
+
 ---
 
 ## Was es ist
