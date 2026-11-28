@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 · 2026-11-28
+
+Sechs Daten-Widgets (`engine` 3, Jane on Android ab 0.4.30): Termine (Calendar), Aufgaben (Tasks), Wetter breit und rund (Weather), Favoriten (Contacts) und Tag (Calendar und Weather). Neue Elemente `termine`, `aufgaben`, `wetter`, `favoriten`, Feld `zeilen`. Die Gestaltungen enthalten nie Daten und nie Adressen, abgerufen wird allein in der App.
+
 ## 0.1.4 · 2026-11-28
 
 Je Widget ein Vorschaubild (`preview.png`, aus der Engine gerendert) und die Vorschauen in der README.

@@ -1,0 +1,109 @@
+{
+  "format": 1,
+  "id": "aufgaben_liste",
+  "name": "Aufgaben (Tasks)",
+  "engine": 3,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "aufgaben",
+          "x": 0.07,
+          "y": 0.2,
+          "groesse": 0.3,
+          "zeilen": 1,
+          "breite": 0.86,
+          "hoehe": 0.6
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 100,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "text",
+          "x": 0.07,
+          "y": 0.08,
+          "groesse": 0.075,
+          "wert": "Aufgaben",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "aufgaben",
+          "x": 0.07,
+          "y": 0.2,
+          "groesse": 0.17,
+          "zeilen": 4,
+          "breite": 0.86,
+          "hoehe": 0.74
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "text",
+          "x": 0.07,
+          "y": 0.1,
+          "groesse": 0.1,
+          "wert": "Aufgaben",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "aufgaben",
+          "x": 0.07,
+          "y": 0.24,
+          "groesse": 0.2,
+          "zeilen": 3,
+          "breite": 0.86,
+          "hoehe": 0.66
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "text",
+          "x": 0.07,
+          "y": 0.06,
+          "groesse": 0.05,
+          "wert": "Aufgaben",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "aufgaben",
+          "x": 0.07,
+          "y": 0.14,
+          "groesse": 0.105,
+          "zeilen": 7,
+          "breite": 0.86,
+          "hoehe": 0.8
+        }
+      ]
+    }
+  ]
+}

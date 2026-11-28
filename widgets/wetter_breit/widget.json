@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "id": "wetter_breit",
+  "name": "Wetter breit (Weather)",
+  "engine": 3,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "wetter",
+          "x": 0.1,
+          "y": 0.08,
+          "groesse": 0.1,
+          "stil": "kompakt",
+          "breite": 0.8,
+          "hoehe": 0.84
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 200,
+        "hoehe": 90
+      },
+      "elemente": [
+        {
+          "typ": "wetter",
+          "x": 0.07,
+          "y": 0.1,
+          "groesse": 0.1,
+          "stil": "voll",
+          "breite": 0.86,
+          "hoehe": 0.8
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 200
+      },
+      "elemente": [
+        {
+          "typ": "wetter",
+          "x": 0.07,
+          "y": 0.07,
+          "groesse": 0.1,
+          "stil": "voll",
+          "breite": 0.86,
+          "hoehe": 0.86
+        }
+      ]
+    }
+  ]
+}

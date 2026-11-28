@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "id": "tag_daten",
+  "name": "Tag (Calendar und Weather)",
+  "engine": 3,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "termine",
+          "x": 0.07,
+          "y": 0.25,
+          "groesse": 0.34,
+          "zeilen": 1,
+          "breite": 0.86,
+          "hoehe": 0.5
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 100,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "wetter",
+          "x": 0.2,
+          "y": 0.04,
+          "groesse": 0.1,
+          "stil": "kompakt",
+          "breite": 0.6,
+          "hoehe": 0.6
+        },
+        {
+          "typ": "termine",
+          "x": 0.07,
+          "y": 0.68,
+          "groesse": 0.2,
+          "zeilen": 1,
+          "breite": 0.86,
+          "hoehe": 0.26
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "wetter",
+          "x": 0.04,
+          "y": 0.08,
+          "groesse": 0.1,
+          "stil": "kompakt",
+          "breite": 0.3,
+          "hoehe": 0.84
+        },
+        {
+          "typ": "termine",
+          "x": 0.4,
+          "y": 0.16,
+          "groesse": 0.22,
+          "zeilen": 3,
+          "breite": 0.56,
+          "hoehe": 0.7
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "wetter",
+          "x": 0.07,
+          "y": 0.05,
+          "groesse": 0.1,
+          "stil": "voll",
+          "breite": 0.86,
+          "hoehe": 0.36
+        },
+        {
+          "typ": "termine",
+          "x": 0.07,
+          "y": 0.46,
+          "groesse": 0.1,
+          "zeilen": 4,
+          "breite": 0.86,
+          "hoehe": 0.48
+        }
+      ]
+    }
+  ]
+}

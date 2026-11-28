@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "id": "favoriten_ring",
+  "name": "Favoriten (Contacts)",
+  "engine": 3,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "favoriten",
+          "x": 0.06,
+          "y": 0.06,
+          "groesse": 0.1,
+          "zeilen": 2,
+          "breite": 0.88,
+          "hoehe": 0.88
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 100,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "favoriten",
+          "x": 0.06,
+          "y": 0.06,
+          "groesse": 0.1,
+          "zeilen": 4,
+          "breite": 0.88,
+          "hoehe": 0.88
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "favoriten",
+          "x": 0.04,
+          "y": 0.06,
+          "groesse": 0.1,
+          "zeilen": 6,
+          "breite": 0.92,
+          "hoehe": 0.88
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "favoriten",
+          "x": 0.06,
+          "y": 0.06,
+          "groesse": 0.1,
+          "zeilen": 6,
+          "breite": 0.88,
+          "hoehe": 0.88
+        }
+      ]
+    }
+  ]
+}

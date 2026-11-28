@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "wetter_rund",
+  "name": "Wetter rund (Weather)",
+  "engine": 3,
+  "form": "rund",
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "wetter",
+          "x": 0.12,
+          "y": 0.1,
+          "groesse": 0.1,
+          "stil": "kompakt",
+          "breite": 0.76,
+          "hoehe": 0.8
+        }
+      ]
+    }
+  ]
+}

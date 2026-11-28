@@ -112,6 +112,54 @@
       "path": "widgets/rechner",
       "engine": 2,
       "version": "2.0.0"
+    },
+    {
+      "id": "termine_liste",
+      "name": "Termine (Calendar)",
+      "description": "Deine nächsten Termine aus Calendar, mit Uhrzeit in Punkten.",
+      "path": "widgets/termine_liste",
+      "engine": 3,
+      "version": "1.0.0"
+    },
+    {
+      "id": "aufgaben_liste",
+      "name": "Aufgaben (Tasks)",
+      "description": "Offene Aufgaben aus Tasks, heute Fälliges zuerst.",
+      "path": "widgets/aufgaben_liste",
+      "engine": 3,
+      "version": "1.0.0"
+    },
+    {
+      "id": "wetter_breit",
+      "name": "Wetter breit (Weather)",
+      "description": "Temperatur in Punkten, Wetterbild, Tiefst- und Höchstwert.",
+      "path": "widgets/wetter_breit",
+      "engine": 3,
+      "version": "1.0.0"
+    },
+    {
+      "id": "wetter_rund",
+      "name": "Wetter rund (Weather)",
+      "description": "Das Wetter deines Ortes als runder Punkt-Kreis.",
+      "path": "widgets/wetter_rund",
+      "engine": 3,
+      "version": "1.0.0"
+    },
+    {
+      "id": "favoriten_ring",
+      "name": "Favoriten (Contacts)",
+      "description": "Bis zu sechs Favoriten aus Contacts, Initialen in Punktringen.",
+      "path": "widgets/favoriten_ring",
+      "engine": 3,
+      "version": "1.0.0"
+    },
+    {
+      "id": "tag_daten",
+      "name": "Tag (Calendar und Weather)",
+      "description": "Nächster Termin und das Wetter auf einen Blick.",
+      "path": "widgets/tag_daten",
+      "engine": 3,
+      "version": "1.0.0"
     }
   ]
 }
