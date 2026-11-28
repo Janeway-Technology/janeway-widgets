@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 · 2026-11-29
+
+Engine 5 (Jane on Android ab 0.4.34): `kalender_termine` (Monat mit Punkten an Tagen mit Terminen, dazu die nächsten Termine) und `rechner_rund` (runde Tasten, Anzeige in Nevan). Neue Felder: `monat.termine`, `aktion` (aufgaben: abhaken|stern|oeffnen, termine: oeffnen), `aufgaben.stern`, `rechner.stil` (flach|rund) und auf Gestaltungsebene `farben` (mono|akzent|farbig). `aufgaben_heute` und `kalender_heute` nutzen `aktion` und den Stern und brauchen jetzt Engine 5.
+
 ## 0.1.6 · 2026-11-28
 
 Fünf neue Gestaltungen mit `engine` 4 (Jane on Android ab 0.4.33): Digitaluhr (Nevan), Uhr gestapelt (Punkte, Minuten im Akzent), Kalender Monat (mit Zahlen, ohne Kontodaten), Kalender Heute (Datum groß, Termine aus Calendar) und Aufgaben (Zahl der offenen Aufgaben groß, dazu die Liste). Neu in Engine 4: die Schrift wählt die Person je Widget (Nevan oder Punkte), `aufgaben` mit `stil` `zahl`.

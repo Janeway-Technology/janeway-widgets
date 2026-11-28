@@ -2,7 +2,7 @@
   "format": 1,
   "id": "aufgaben_heute",
   "name": "Aufgaben",
-  "engine": 4,
+  "engine": 5,
   "stufen": [
     {
       "ab": {
@@ -63,7 +63,9 @@
           "groesse": 0.25,
           "zeilen": 3,
           "breite": 0.6,
-          "hoehe": 0.78
+          "hoehe": 0.78,
+          "aktion": "abhaken",
+          "stern": true
         }
       ]
     },
@@ -99,7 +101,9 @@
           "groesse": 0.12,
           "zeilen": 4,
           "breite": 0.86,
-          "hoehe": 0.48
+          "hoehe": 0.48,
+          "aktion": "abhaken",
+          "stern": true
         }
       ]
     }
