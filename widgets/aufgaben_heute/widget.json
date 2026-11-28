@@ -1,0 +1,107 @@
+{
+  "format": 1,
+  "id": "aufgaben_heute",
+  "name": "Aufgaben",
+  "engine": 4,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "aufgaben",
+          "x": 0.5,
+          "y": 0.42,
+          "groesse": 0.5,
+          "stil": "zahl",
+          "schrift": "nevan",
+          "ausrichtung": "mitte"
+        },
+        {
+          "typ": "text",
+          "x": 0.5,
+          "y": 0.8,
+          "groesse": 0.13,
+          "wert": "offen",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "mitte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "aufgaben",
+          "x": 0.07,
+          "y": 0.44,
+          "groesse": 0.5,
+          "stil": "zahl",
+          "schrift": "nevan",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "text",
+          "x": 0.07,
+          "y": 0.82,
+          "groesse": 0.12,
+          "wert": "offen",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "aufgaben",
+          "x": 0.34,
+          "y": 0.12,
+          "groesse": 0.25,
+          "zeilen": 3,
+          "breite": 0.6,
+          "hoehe": 0.78
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "aufgaben",
+          "x": 0.07,
+          "y": 0.19,
+          "groesse": 0.3,
+          "stil": "zahl",
+          "schrift": "nevan",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "text",
+          "x": 0.07,
+          "y": 0.38,
+          "groesse": 0.07,
+          "wert": "offen",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "aufgaben",
+          "x": 0.07,
+          "y": 0.48,
+          "groesse": 0.12,
+          "zeilen": 4,
+          "breite": 0.86,
+          "hoehe": 0.48
+        }
+      ]
+    }
+  ]
+}

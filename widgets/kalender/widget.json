@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "id": "kalender",
+  "name": "Kalender Monat",
+  "engine": 4,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.5,
+          "y": 0.42,
+          "groesse": 0.5,
+          "format": "d",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "mitte"
+        },
+        {
+          "typ": "datum",
+          "x": 0.5,
+          "y": 0.8,
+          "groesse": 0.13,
+          "format": "EEEE",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "mitte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.24,
+          "groesse": 0.13,
+          "format": "EEEE",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.56,
+          "groesse": 0.42,
+          "format": "d",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.86,
+          "groesse": 0.12,
+          "format": "MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "monat",
+          "x": 0.7,
+          "y": 0.5,
+          "groesse": 0.5,
+          "breite": 0.56,
+          "hoehe": 0.9
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.1,
+          "groesse": 0.1,
+          "format": "MMMM",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.93,
+          "y": 0.1,
+          "groesse": 0.07,
+          "format": "yyyy",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "rechts"
+        },
+        {
+          "typ": "monat",
+          "x": 0.5,
+          "y": 0.58,
+          "groesse": 0.5,
+          "breite": 0.88,
+          "hoehe": 0.78
+        }
+      ]
+    }
+  ]
+}

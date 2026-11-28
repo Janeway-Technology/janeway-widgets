@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "id": "kalender_heute",
+  "name": "Kalender Heute",
+  "engine": 4,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.1,
+          "y": 0.2,
+          "groesse": 0.26,
+          "format": "d",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.9,
+          "y": 0.2,
+          "groesse": 0.11,
+          "format": "EEE",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "rechts"
+        },
+        {
+          "typ": "termine",
+          "x": 0.1,
+          "y": 0.44,
+          "groesse": 0.22,
+          "schrift": "nevan",
+          "zeilen": 2,
+          "breite": 0.84,
+          "hoehe": 0.5
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.2,
+          "groesse": 0.12,
+          "format": "EEEE",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.55,
+          "groesse": 0.46,
+          "format": "d",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.86,
+          "groesse": 0.11,
+          "format": "MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "termine",
+          "x": 0.36,
+          "y": 0.12,
+          "groesse": 0.25,
+          "schrift": "nevan",
+          "zeilen": 3,
+          "breite": 0.58,
+          "hoehe": 0.78
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.15,
+          "groesse": 0.22,
+          "format": "d",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.4,
+          "y": 0.1,
+          "groesse": 0.065,
+          "format": "EEEE",
+          "schrift": "geist",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.4,
+          "y": 0.2,
+          "groesse": 0.065,
+          "format": "MMMM yyyy",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "termine",
+          "x": 0.07,
+          "y": 0.34,
+          "groesse": 0.11,
+          "schrift": "nevan",
+          "zeilen": 5,
+          "breite": 0.86,
+          "hoehe": 0.62
+        }
+      ]
+    }
+  ]
+}

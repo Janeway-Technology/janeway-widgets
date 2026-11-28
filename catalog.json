@@ -160,6 +160,46 @@
       "path": "widgets/tag_daten",
       "engine": 3,
       "version": "1.0.0"
+    },
+    {
+      "id": "digitaluhr",
+      "name": "Digitaluhr",
+      "description": "Die Uhrzeit groß in Nevan oder Punkten, darunter das Datum.",
+      "path": "widgets/digitaluhr",
+      "engine": 4,
+      "version": "1.0.0"
+    },
+    {
+      "id": "uhr_gestapelt",
+      "name": "Uhr gestapelt",
+      "description": "Stunden über Minuten, groß in Punkten oder Nevan.",
+      "path": "widgets/uhr_gestapelt",
+      "engine": 4,
+      "version": "1.0.0"
+    },
+    {
+      "id": "kalender",
+      "name": "Kalender Monat",
+      "description": "Der Monat mit allen Tagen, heute hervorgehoben, dazu das Datum groß.",
+      "path": "widgets/kalender",
+      "engine": 4,
+      "version": "1.0.0"
+    },
+    {
+      "id": "kalender_heute",
+      "name": "Kalender Heute",
+      "description": "Das Datum groß, daneben deine nächsten Termine aus Calendar.",
+      "path": "widgets/kalender_heute",
+      "engine": 4,
+      "version": "1.0.0"
+    },
+    {
+      "id": "aufgaben_heute",
+      "name": "Aufgaben",
+      "description": "Wie viel offen ist, groß, und die nächsten Aufgaben aus Tasks.",
+      "path": "widgets/aufgaben_heute",
+      "engine": 4,
+      "version": "1.0.0"
     }
   ]
 }

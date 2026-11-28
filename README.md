@@ -24,11 +24,12 @@ Widgets für den Startbildschirm, geliefert von Jane on Android (später Jane on
 | 1 | Jane on Android in Module gegliedert | fertig (0.4.26) |
 | 2 | Widget-Engine, 14 Widgets ohne Kontodaten, Material deckend, transparent, Frosted Glass, Liquid Glass | fertig (0.4.29) |
 | 3 | Lesezugang per API-Schlüssel, Daten-Widgets für Calendar, Tasks, Weather, Contacts (6 Gestaltungen, Engine 3) | fertig (0.4.30) |
-| 4 | Messenger | geplant |
+| 4 | Neue Uhren, Kalender und Aufgaben, Schrift je Widget wählbar (Nevan oder Punkte, Engine 4) | fertig (0.4.33) |
+| 5 | Messenger | geplant |
 
 ## Widgets
 
-Gestaltung „Nothing, aber Janeway“: Punktmatrix mit runden Punkten, Monochrom aus dem Theme mit einem Akzent (`primary`), große runde Formen. Die Uhren und Rechner brauchen Engine 2, die sechs Daten-Widgets (Termine, Aufgaben, Wetter, Favoriten, Tag) Engine 3 (Jane on Android ab 0.4.30).
+Gestaltung „Nothing, aber Janeway“: Punktmatrix mit runden Punkten, Monochrom aus dem Theme mit einem Akzent (`primary`), große runde Formen. Die Uhren und Rechner brauchen Engine 2, die sechs Daten-Widgets (Termine, Aufgaben, Wetter, Favoriten, Tag) Engine 3 (Jane on Android ab 0.4.30). Die fünf neuen (Digitaluhr, Uhr gestapelt, Kalender Monat, Kalender Heute, Aufgaben) brauchen Engine 4 (ab 0.4.33). Ab Engine 4 wählt man je Widget die Schrift: wie gestaltet, Nevan oder Punkte; getauscht wird jedes Element, das die Gestaltung in Nevan oder Punkten setzt.
 
 | Vorschau | Widget |
 |:---:|---|
@@ -52,6 +53,11 @@ Gestaltung „Nothing, aber Janeway“: Punktmatrix mit runden Punkten, Monochro
 | <img src="widgets/wetter_rund/preview.png" width="120" alt="Wetter rund (Weather)"> | **Wetter rund (Weather)**<br>Das Wetter deines Ortes als runder Punkt-Kreis. |
 | <img src="widgets/favoriten_ring/preview.png" width="120" alt="Favoriten (Contacts)"> | **Favoriten (Contacts)**<br>Bis zu sechs Favoriten aus Contacts, Initialen in Punktringen. |
 | <img src="widgets/tag_daten/preview.png" width="120" alt="Tag (Calendar und Weather)"> | **Tag (Calendar und Weather)**<br>Nächster Termin und das Wetter auf einen Blick. |
+| <img src="widgets/digitaluhr/preview.png" width="120" alt="Digitaluhr"> | **Digitaluhr**<br>Die Uhrzeit groß in Nevan oder Punkten, darunter das Datum. |
+| <img src="widgets/uhr_gestapelt/preview.png" width="120" alt="Uhr gestapelt"> | **Uhr gestapelt**<br>Stunden über Minuten, groß in Punkten oder Nevan. |
+| <img src="widgets/kalender/preview.png" width="120" alt="Kalender Monat"> | **Kalender Monat**<br>Der Monat mit allen Tagen, heute hervorgehoben, dazu das Datum groß. |
+| <img src="widgets/kalender_heute/preview.png" width="120" alt="Kalender Heute"> | **Kalender Heute**<br>Das Datum groß, daneben deine nächsten Termine aus Calendar. |
+| <img src="widgets/aufgaben_heute/preview.png" width="120" alt="Aufgaben"> | **Aufgaben**<br>Wie viel offen ist, groß, und die nächsten Aufgaben aus Tasks. |
 
 Die Daten-Widgets enthalten nie Daten: Jane on holt sie mit dem Lesezugang der Person selbst, die Vorschaubilder zeigen erfundene Beispiele. Neu in Engine 3: Elemente `termine`, `aufgaben`, `wetter`, `favoriten` (Kasten aus `x`, `y`, `breite`, `hoehe`, `zeilen`, bei `wetter` `stil` `voll` oder `kompakt`).
 

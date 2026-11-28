@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 · 2026-11-28
+
+Fünf neue Gestaltungen mit `engine` 4 (Jane on Android ab 0.4.33): Digitaluhr (Nevan), Uhr gestapelt (Punkte, Minuten im Akzent), Kalender Monat (mit Zahlen, ohne Kontodaten), Kalender Heute (Datum groß, Termine aus Calendar) und Aufgaben (Zahl der offenen Aufgaben groß, dazu die Liste). Neu in Engine 4: die Schrift wählt die Person je Widget (Nevan oder Punkte), `aufgaben` mit `stil` `zahl`.
+
 ## 0.1.5 · 2026-11-28
 
 Sechs Daten-Widgets (`engine` 3, Jane on Android ab 0.4.30): Termine (Calendar), Aufgaben (Tasks), Wetter breit und rund (Weather), Favoriten (Contacts) und Tag (Calendar und Weather). Neue Elemente `termine`, `aufgaben`, `wetter`, `favoriten`, Feld `zeilen`. Die Gestaltungen enthalten nie Daten und nie Adressen, abgerufen wird allein in der App.
