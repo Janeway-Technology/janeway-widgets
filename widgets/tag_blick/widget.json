@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "id": "tag_blick",
+  "name": "Tag auf einen Blick",
+  "engine": 2,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.28,
+          "format": "HH:mm",
+          "schrift": "punkte",
+          "ausrichtung": "mitte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 100,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.5,
+          "y": 0.42,
+          "groesse": 0.22,
+          "format": "HH:mm",
+          "schrift": "punkte",
+          "ausrichtung": "mitte",
+          "gitter": true
+        },
+        {
+          "typ": "datum",
+          "x": 0.5,
+          "y": 0.68,
+          "groesse": 0.075,
+          "format": "EEE, d. MMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "mitte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.07,
+          "y": 0.38,
+          "groesse": 0.34,
+          "format": "HH:mm",
+          "schrift": "punkte",
+          "ausrichtung": "links",
+          "gitter": true
+        },
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.74,
+          "groesse": 0.08,
+          "format": "EEEE, d. MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "punktring",
+          "x": 0.82,
+          "y": 0.5,
+          "groesse": 0.72,
+          "quelle": "akku",
+          "label": "Akku %"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "zeit",
+          "x": 0.07,
+          "y": 0.17,
+          "groesse": 0.15,
+          "format": "HH:mm",
+          "schrift": "punkte",
+          "ausrichtung": "links",
+          "gitter": true
+        },
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.33,
+          "groesse": 0.05,
+          "format": "EEE, d. MMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "punktring",
+          "x": 0.84,
+          "y": 0.17,
+          "groesse": 0.26,
+          "quelle": "akku",
+          "label": "Akku %"
+        },
+        {
+          "typ": "punktraster",
+          "x": 0.5,
+          "y": 0.7,
+          "groesse": 0.8,
+          "quelle": "monat",
+          "breite": 0.86,
+          "hoehe": 0.54
+        }
+      ]
+    }
+  ]
+}

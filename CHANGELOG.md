@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.4 · 2026-11-28
+
+Je Widget ein Vorschaubild (`preview.png`, aus der Engine gerendert) und die Vorschauen in der README.
+
+## 0.1.3 · 2026-11-28
+
+Vierzehn neue Widgets „Nothing, aber Janeway“ ersetzen die dreizehn der ersten Fassung: Punktmatrix-Schrift mit runden Punkten, Punktringe (Akku, Tag, Jahr), Punktraster (Monat, Jahr mit 365 Punkten), runde Widgets, ein Rechner. Alle `engine` 2 (Jane on Android ab 0.4.29). Neue Elemente `punktring`, `punktraster`, `rechner`, Schrift `punkte`, `form`, `versalien`, `gitter`.
+
 ## 0.1.2 · 2026-11-27
 
 Dreizehn Widgets ohne Kontodaten (Uhren, Wortuhr, Datum, Monat, Weltzeit, Akku, Jahr, Signet, Kombinationen), je mit Stufen nach Größe.

@@ -2,7 +2,7 @@
   "format": 1,
   "id": "wortuhr",
   "name": "Wortuhr",
-  "engine": 1,
+  "engine": 2,
   "stufen": [
     {
       "ab": {
@@ -15,8 +15,8 @@
           "x": 0.08,
           "y": 0.5,
           "groesse": 0.2,
-          "schrift": "nevan",
-          "farbe": "foreground",
+          "schrift": "geist",
+          "versalien": true,
           "ausrichtung": "links"
         }
       ]
@@ -24,26 +24,33 @@
     {
       "ab": {
         "breite": 220,
-        "hoehe": 160
+        "hoehe": 100
       },
       "elemente": [
         {
           "typ": "wortuhr",
-          "x": 0.08,
-          "y": 0.45,
-          "groesse": 0.16,
-          "schrift": "nevan",
-          "farbe": "foreground",
-          "ausrichtung": "links"
-        },
-        {
-          "typ": "datum",
-          "x": 0.08,
-          "y": 0.88,
-          "groesse": 0.08,
-          "format": "EEEE, d. MMMM",
+          "x": 0.07,
+          "y": 0.5,
+          "groesse": 0.2,
           "schrift": "geist",
-          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "wortuhr",
+          "x": 0.07,
+          "y": 0.5,
+          "groesse": 0.13,
+          "schrift": "geist",
+          "versalien": true,
           "ausrichtung": "links"
         }
       ]

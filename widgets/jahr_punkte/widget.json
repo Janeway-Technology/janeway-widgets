@@ -1,0 +1,112 @@
+{
+  "format": 1,
+  "id": "jahr_punkte",
+  "name": "Jahr 365 Punkte",
+  "engine": 2,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "punktraster",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.9,
+          "quelle": "jahr",
+          "breite": 0.88,
+          "hoehe": 0.88
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "punktraster",
+          "x": 0.33,
+          "y": 0.5,
+          "groesse": 0.9,
+          "quelle": "jahr",
+          "breite": 0.58,
+          "hoehe": 0.84
+        },
+        {
+          "typ": "text",
+          "x": 0.93,
+          "y": 0.28,
+          "groesse": 0.08,
+          "wert": "Tag",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "rechts"
+        },
+        {
+          "typ": "datum",
+          "x": 0.93,
+          "y": 0.53,
+          "groesse": 0.24,
+          "format": "D",
+          "schrift": "punkte",
+          "ausrichtung": "rechts"
+        },
+        {
+          "typ": "datum",
+          "x": 0.93,
+          "y": 0.84,
+          "groesse": 0.08,
+          "format": "yyyy",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "rechts"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "punktraster",
+          "x": 0.5,
+          "y": 0.45,
+          "groesse": 0.9,
+          "quelle": "jahr",
+          "breite": 0.86,
+          "hoehe": 0.7
+        },
+        {
+          "typ": "text",
+          "x": 0.07,
+          "y": 0.9,
+          "groesse": 0.06,
+          "wert": "Jahr",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.93,
+          "y": 0.9,
+          "groesse": 0.06,
+          "format": "yyyy",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "rechts"
+        }
+      ]
+    }
+  ]
+}

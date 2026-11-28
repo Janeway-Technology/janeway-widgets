@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "id": "tag_ring",
+  "name": "Tag Punktring",
+  "engine": 2,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "punktring",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.8,
+          "quelle": "tag",
+          "label": "Tag %"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "punktring",
+          "x": 0.27,
+          "y": 0.5,
+          "groesse": 0.86,
+          "quelle": "tag",
+          "label": "Tag %"
+        },
+        {
+          "typ": "zeit",
+          "x": 0.56,
+          "y": 0.42,
+          "groesse": 0.2,
+          "format": "HH:mm",
+          "schrift": "punkte",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.56,
+          "y": 0.72,
+          "groesse": 0.08,
+          "format": "EEEE",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "punktring",
+          "x": 0.5,
+          "y": 0.38,
+          "groesse": 0.6,
+          "quelle": "tag",
+          "label": "Tag %"
+        },
+        {
+          "typ": "zeit",
+          "x": 0.5,
+          "y": 0.81,
+          "groesse": 0.12,
+          "format": "HH:mm",
+          "schrift": "punkte",
+          "ausrichtung": "mitte",
+          "gitter": true
+        },
+        {
+          "typ": "datum",
+          "x": 0.5,
+          "y": 0.93,
+          "groesse": 0.045,
+          "format": "EEEE",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "mitte"
+        }
+      ]
+    }
+  ]
+}

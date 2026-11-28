@@ -1,8 +1,9 @@
 {
   "format": 1,
-  "id": "jahr",
-  "name": "Jahr",
-  "engine": 1,
+  "id": "akku_ring",
+  "name": "Akku Punktring",
+  "engine": 2,
+  "form": "rund",
   "stufen": [
     {
       "ab": {
@@ -11,12 +12,12 @@
       },
       "elemente": [
         {
-          "typ": "jahr",
+          "typ": "punktring",
           "x": 0.5,
           "y": 0.5,
-          "groesse": 0.6,
-          "schrift": "nevan",
-          "farbe": "foreground"
+          "groesse": 0.9,
+          "quelle": "akku",
+          "label": "Akku %"
         }
       ]
     }

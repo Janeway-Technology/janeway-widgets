@@ -22,29 +22,32 @@ Widgets für den Startbildschirm, geliefert von Jane on Android (später Jane on
 | Phase | Inhalt | Stand |
 |---|---|---|
 | 1 | Jane on Android in Module gegliedert | fertig (0.4.26) |
-| 2 | Widget-Engine, 13 Widgets ohne Kontodaten, Material deckend, transparent, Frosted Glass, Liquid Glass | in Arbeit |
-| 3 | Lesezugang je Gerät, dann Weather, Calendar, Tasks, Contacts | geplant |
+| 2 | Widget-Engine, 14 Widgets ohne Kontodaten, Material deckend, transparent, Frosted Glass, Liquid Glass | fertig (0.4.29) |
+| 3 | Lesezugang per API-Schlüssel, dann Weather, Calendar, Tasks, Contacts | in Arbeit |
 | 4 | Messenger | geplant |
 
 ## Widgets
 
-| Widget | Was es zeigt |
-|---|---|
-| Uhr | Die Zeit in Nevan, ab 4×2 mit Datum |
-| Uhr groß | Riesige Ziffern, oben klein der Tag |
-| Uhr analog | Zifferblatt mit Punkten, breit mit Zeit und Datum daneben |
-| Uhr analog, schlicht | Nur Zeiger und Striche |
-| Wortuhr | „Es ist viertel nach drei“ |
-| Datum | Tag groß, Wochentag darüber |
-| Monat | Der ganze Monat, heute hervorgehoben |
-| Weltzeit | Berlin, New York, Tokio |
-| Akku | Ladestand als Ring oder Balken |
-| Jahr | Wie viel vom Jahr schon vorbei ist |
-| Signet | Der Janeway-Kopf als Punktraster, breit mit Schriftzug |
-| Uhr mit Signet | Kopf links, Zeit und Datum rechts |
-| Tag auf einen Blick | Zeit, Datum, Akku, ab 4×4 mit Monat |
+Gestaltung „Nothing, aber Janeway“: Punktmatrix mit runden Punkten, Monochrom aus dem Theme mit einem Akzent (`primary`), große runde Formen. Alle Widgets brauchen Engine 2.
 
-Jedes Widget hat Stufen je Größe: kleiner gezogen zeigt es weniger, größer mehr.
+| Vorschau | Widget |
+|:---:|---|
+| <img src="widgets/uhr_punkte/preview.png" width="120" alt="Uhr Punktmatrix"> | **Uhr Punktmatrix**<br>Die Uhrzeit in runden Punkten, ab 4×2 mit Datum. |
+| <img src="widgets/uhr_rund/preview.png" width="120" alt="Uhr rund"> | **Uhr rund**<br>Runde Analoguhr mit Punkten, die aktuelle Stunde im Akzent. |
+| <img src="widgets/uhr_gross_punkte/preview.png" width="120" alt="Uhr groß Punktmatrix"> | **Uhr groß Punktmatrix**<br>Riesige Punktziffern, klein gezogen Stunde über Minute. |
+| <img src="widgets/wortuhr/preview.png" width="120" alt="Wortuhr"> | **Wortuhr**<br>Die Zeit in Worten: „Es ist viertel nach drei“. |
+| <img src="widgets/datum_rund/preview.png" width="120" alt="Datum rund"> | **Datum rund**<br>Der Tag als Punktziffer im Kreis, Wochentag und Monat klein. |
+| <img src="widgets/monat_punkte/preview.png" width="120" alt="Monat Punktraster"> | **Monat Punktraster**<br>Der Monat als Punkte, heute im Akzent. |
+| <img src="widgets/jahr_punkte/preview.png" width="120" alt="Jahr 365 Punkte"> | **Jahr 365 Punkte**<br>Jeder Tag des Jahres ein Punkt, heute im Akzent. |
+| <img src="widgets/tag_ring/preview.png" width="120" alt="Tag Punktring"> | **Tag Punktring**<br>Wie viel vom Tag vorbei ist, als Ring aus Punkten. |
+| <img src="widgets/akku_ring/preview.png" width="120" alt="Akku Punktring"> | **Akku Punktring**<br>Ladestand als runder Punktring. |
+| <img src="widgets/weltzeit/preview.png" width="120" alt="Weltzeit"> | **Weltzeit**<br>Berlin, New York und Tokio in Punktziffern. |
+| <img src="widgets/signet/preview.png" width="120" alt="Signet"> | **Signet**<br>Der Janeway-Kopf als Punktraster. |
+| <img src="widgets/uhr_signet/preview.png" width="120" alt="Uhr und Signet"> | **Uhr und Signet**<br>Janeway-Kopf links, Zeit und Datum rechts. |
+| <img src="widgets/tag_blick/preview.png" width="120" alt="Tag auf einen Blick"> | **Tag auf einen Blick**<br>Zeit, Datum, Akku und der Monat in Punkten. |
+| <img src="widgets/rechner/preview.png" width="120" alt="Rechner"> | **Rechner**<br>Rechnen auf dem Startbildschirm: Ziffern, + − × ÷, Komma, Prozent. |
+
+Jedes Widget hat Stufen je Größe (2×2, 4×2, 4×4): kleiner gezogen zeigt es weniger, größer mehr. Neu in Engine 2: Elemente `punktring` und `punktraster`, Rechner (`rechner`), Schrift `punkte`, `form` (eckig oder rund), `versalien` und `gitter`.
 
 ## Themes
 

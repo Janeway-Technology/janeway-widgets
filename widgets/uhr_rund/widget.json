@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "uhr_rund",
+  "name": "Uhr rund",
+  "engine": 2,
+  "form": "rund",
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "analog",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.8,
+          "stil": "punkte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 100,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "analog",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.84,
+          "stil": "ring"
+        }
+      ]
+    }
+  ]
+}

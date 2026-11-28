@@ -2,108 +2,116 @@
   "format": 1,
   "widgets": [
     {
-      "id": "uhr_digital",
-      "name": "Uhr",
-      "description": "Die Zeit in Nevan, ab 4×2 mit Datum.",
-      "path": "widgets/uhr_digital",
-      "engine": 1,
-      "version": "1.0.0"
+      "id": "uhr_punkte",
+      "name": "Uhr Punktmatrix",
+      "description": "Die Uhrzeit in runden Punkten, ab 4×2 mit Datum.",
+      "path": "widgets/uhr_punkte",
+      "engine": 2,
+      "version": "2.0.0"
     },
     {
-      "id": "uhr_gross",
-      "name": "Uhr groß",
-      "description": "Riesige Ziffern, oben klein der Tag.",
-      "path": "widgets/uhr_gross",
-      "engine": 1,
-      "version": "1.0.0"
+      "id": "uhr_rund",
+      "name": "Uhr rund",
+      "description": "Runde Analoguhr mit Punkten, die aktuelle Stunde im Akzent.",
+      "path": "widgets/uhr_rund",
+      "engine": 2,
+      "version": "2.0.0"
     },
     {
-      "id": "uhr_analog",
-      "name": "Uhr analog",
-      "description": "Zifferblatt mit Punkten, breit mit Zeit und Datum daneben.",
-      "path": "widgets/uhr_analog",
-      "engine": 1,
-      "version": "1.0.0"
-    },
-    {
-      "id": "uhr_analog_rein",
-      "name": "Uhr analog, schlicht",
-      "description": "Nur Zeiger und Striche, nichts sonst.",
-      "path": "widgets/uhr_analog_rein",
-      "engine": 1,
-      "version": "1.0.0"
+      "id": "uhr_gross_punkte",
+      "name": "Uhr groß Punktmatrix",
+      "description": "Riesige Punktziffern, klein gezogen Stunde über Minute.",
+      "path": "widgets/uhr_gross_punkte",
+      "engine": 2,
+      "version": "2.0.0"
     },
     {
       "id": "wortuhr",
       "name": "Wortuhr",
-      "description": "„Es ist viertel nach drei“: die Zeit in Worten.",
+      "description": "Die Zeit in Worten: „Es ist viertel nach drei“.",
       "path": "widgets/wortuhr",
-      "engine": 1,
-      "version": "1.0.0"
+      "engine": 2,
+      "version": "2.0.0"
     },
     {
-      "id": "datum",
-      "name": "Datum",
-      "description": "Tag groß, Wochentag darüber, breit mit Monat.",
-      "path": "widgets/datum",
-      "engine": 1,
-      "version": "1.0.0"
+      "id": "datum_rund",
+      "name": "Datum rund",
+      "description": "Der Tag als Punktziffer im Kreis, Wochentag und Monat klein.",
+      "path": "widgets/datum_rund",
+      "engine": 2,
+      "version": "2.0.0"
     },
     {
-      "id": "kalender_monat",
-      "name": "Monat",
-      "description": "Der ganze Monat, heute hervorgehoben.",
-      "path": "widgets/kalender_monat",
-      "engine": 1,
-      "version": "1.0.0"
+      "id": "monat_punkte",
+      "name": "Monat Punktraster",
+      "description": "Der Monat als Punkte, heute im Akzent.",
+      "path": "widgets/monat_punkte",
+      "engine": 2,
+      "version": "2.0.0"
+    },
+    {
+      "id": "jahr_punkte",
+      "name": "Jahr 365 Punkte",
+      "description": "Jeder Tag des Jahres ein Punkt, heute im Akzent.",
+      "path": "widgets/jahr_punkte",
+      "engine": 2,
+      "version": "2.0.0"
+    },
+    {
+      "id": "tag_ring",
+      "name": "Tag Punktring",
+      "description": "Wie viel vom Tag vorbei ist, als Ring aus Punkten.",
+      "path": "widgets/tag_ring",
+      "engine": 2,
+      "version": "2.0.0"
+    },
+    {
+      "id": "akku_ring",
+      "name": "Akku Punktring",
+      "description": "Ladestand als runder Punktring.",
+      "path": "widgets/akku_ring",
+      "engine": 2,
+      "version": "2.0.0"
     },
     {
       "id": "weltzeit",
       "name": "Weltzeit",
-      "description": "Hier, New York und Tokio.",
+      "description": "Berlin, New York und Tokio in Punktziffern.",
       "path": "widgets/weltzeit",
-      "engine": 1,
-      "version": "1.0.0"
-    },
-    {
-      "id": "akku",
-      "name": "Akku",
-      "description": "Ladestand als Ring, breit als Balken.",
-      "path": "widgets/akku",
-      "engine": 1,
-      "version": "1.0.0"
-    },
-    {
-      "id": "jahr",
-      "name": "Jahr",
-      "description": "Wie viel vom Jahr schon vorbei ist.",
-      "path": "widgets/jahr",
-      "engine": 1,
-      "version": "1.0.0"
+      "engine": 2,
+      "version": "2.0.0"
     },
     {
       "id": "signet",
       "name": "Signet",
-      "description": "Der Janeway-Kopf als Punktraster, breit mit Schriftzug.",
+      "description": "Der Janeway-Kopf als Punktraster.",
       "path": "widgets/signet",
-      "engine": 1,
-      "version": "1.0.0"
+      "engine": 2,
+      "version": "2.0.0"
     },
     {
       "id": "uhr_signet",
-      "name": "Uhr mit Signet",
-      "description": "Kopf links, Zeit und Datum rechts.",
+      "name": "Uhr und Signet",
+      "description": "Janeway-Kopf links, Zeit und Datum rechts.",
       "path": "widgets/uhr_signet",
-      "engine": 1,
-      "version": "1.0.0"
+      "engine": 2,
+      "version": "2.0.0"
     },
     {
-      "id": "tag",
+      "id": "tag_blick",
       "name": "Tag auf einen Blick",
-      "description": "Zeit, Datum, Akku und Jahr in einem.",
-      "path": "widgets/tag",
-      "engine": 1,
-      "version": "1.0.0"
+      "description": "Zeit, Datum, Akku und der Monat in Punkten.",
+      "path": "widgets/tag_blick",
+      "engine": 2,
+      "version": "2.0.0"
+    },
+    {
+      "id": "rechner",
+      "name": "Rechner",
+      "description": "Rechnen auf dem Startbildschirm: Ziffern, + − × ÷, Komma, Prozent.",
+      "path": "widgets/rechner",
+      "engine": 2,
+      "version": "2.0.0"
     }
   ]
 }

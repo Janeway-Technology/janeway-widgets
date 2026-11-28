@@ -1,8 +1,8 @@
 {
   "format": 1,
   "id": "uhr_signet",
-  "name": "Uhr mit Signet",
-  "engine": 1,
+  "name": "Uhr und Signet",
+  "engine": 2,
   "stufen": [
     {
       "ab": {
@@ -14,42 +14,103 @@
           "typ": "zeit",
           "x": 0.5,
           "y": 0.5,
-          "groesse": 0.55,
-          "schrift": "nevan",
-          "farbe": "foreground",
+          "groesse": 0.3,
+          "format": "HH:mm",
+          "schrift": "punkte",
           "ausrichtung": "mitte"
         }
       ]
     },
     {
       "ab": {
-        "breite": 220,
-        "hoehe": 110
+        "breite": 100,
+        "hoehe": 100
       },
       "elemente": [
         {
           "typ": "signet",
-          "x": 0.2,
-          "y": 0.5,
-          "groesse": 0.86
+          "x": 0.5,
+          "y": 0.3,
+          "groesse": 0.4
         },
         {
           "typ": "zeit",
-          "x": 0.66,
-          "y": 0.44,
-          "groesse": 0.38,
-          "schrift": "nevan",
-          "farbe": "foreground",
-          "ausrichtung": "mitte"
+          "x": 0.5,
+          "y": 0.74,
+          "groesse": 0.2,
+          "format": "HH:mm",
+          "schrift": "punkte",
+          "ausrichtung": "mitte",
+          "gitter": true
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "signet",
+          "x": 0.17,
+          "y": 0.5,
+          "groesse": 0.8
+        },
+        {
+          "typ": "zeit",
+          "x": 0.36,
+          "y": 0.42,
+          "groesse": 0.34,
+          "format": "HH:mm",
+          "schrift": "punkte",
+          "ausrichtung": "links",
+          "gitter": true
         },
         {
           "typ": "datum",
-          "x": 0.66,
-          "y": 0.76,
-          "groesse": 0.12,
+          "x": 0.36,
+          "y": 0.8,
+          "groesse": 0.08,
           "format": "EEEE, d. MMM",
           "schrift": "geist",
           "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "signet",
+          "x": 0.5,
+          "y": 0.3,
+          "groesse": 0.5
+        },
+        {
+          "typ": "zeit",
+          "x": 0.5,
+          "y": 0.7,
+          "groesse": 0.17,
+          "format": "HH:mm",
+          "schrift": "punkte",
+          "ausrichtung": "mitte",
+          "gitter": true
+        },
+        {
+          "typ": "datum",
+          "x": 0.5,
+          "y": 0.87,
+          "groesse": 0.05,
+          "format": "EEEE, d. MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
           "ausrichtung": "mitte"
         }
       ]

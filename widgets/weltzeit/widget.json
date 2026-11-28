@@ -2,7 +2,7 @@
   "format": 1,
   "id": "weltzeit",
   "name": "Weltzeit",
-  "engine": 1,
+  "engine": 2,
   "stufen": [
     {
       "ab": {
@@ -14,53 +14,115 @@
           "typ": "weltzeit",
           "x": 0.5,
           "y": 0.5,
-          "groesse": 0.3,
+          "groesse": 0.32,
+          "zone": "Europe/Berlin",
+          "label": "Berlin",
+          "schrift": "punkte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 100,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "weltzeit",
+          "x": 0.5,
+          "y": 0.3,
+          "groesse": 0.2,
+          "zone": "Europe/Berlin",
+          "label": "Berlin",
+          "schrift": "punkte"
+        },
+        {
+          "typ": "weltzeit",
+          "x": 0.5,
+          "y": 0.74,
+          "groesse": 0.2,
           "zone": "America/New_York",
           "label": "New York",
-          "schrift": "geist",
-          "farbe": "foreground",
-          "ausrichtung": "mitte"
+          "schrift": "punkte"
         }
       ]
     },
     {
       "ab": {
         "breite": 220,
-        "hoehe": 110
+        "hoehe": 100
       },
       "elemente": [
         {
           "typ": "weltzeit",
-          "x": 0.18,
-          "y": 0.5,
-          "groesse": 0.22,
+          "x": 0.19,
+          "y": 0.6,
+          "groesse": 0.16,
           "zone": "Europe/Berlin",
           "label": "Berlin",
-          "schrift": "geist",
-          "farbe": "foreground",
-          "ausrichtung": "mitte"
+          "schrift": "punkte"
         },
         {
           "typ": "weltzeit",
           "x": 0.5,
-          "y": 0.5,
-          "groesse": 0.22,
+          "y": 0.6,
+          "groesse": 0.16,
           "zone": "America/New_York",
           "label": "New York",
-          "schrift": "geist",
-          "farbe": "foreground",
-          "ausrichtung": "mitte"
+          "schrift": "punkte"
         },
         {
           "typ": "weltzeit",
-          "x": 0.82,
-          "y": 0.5,
-          "groesse": 0.22,
+          "x": 0.81,
+          "y": 0.6,
+          "groesse": 0.16,
           "zone": "Asia/Tokyo",
           "label": "Tokio",
-          "schrift": "geist",
-          "farbe": "foreground",
-          "ausrichtung": "mitte"
+          "schrift": "punkte"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "weltzeit",
+          "x": 0.5,
+          "y": 0.2,
+          "groesse": 0.11,
+          "zone": "Europe/Berlin",
+          "label": "Berlin",
+          "schrift": "punkte"
+        },
+        {
+          "typ": "weltzeit",
+          "x": 0.5,
+          "y": 0.42,
+          "groesse": 0.11,
+          "zone": "America/New_York",
+          "label": "New York",
+          "schrift": "punkte"
+        },
+        {
+          "typ": "weltzeit",
+          "x": 0.5,
+          "y": 0.64,
+          "groesse": 0.11,
+          "zone": "Asia/Tokyo",
+          "label": "Tokio",
+          "schrift": "punkte"
+        },
+        {
+          "typ": "weltzeit",
+          "x": 0.5,
+          "y": 0.86,
+          "groesse": 0.11,
+          "zone": "Australia/Sydney",
+          "label": "Sydney",
+          "schrift": "punkte"
         }
       ]
     }

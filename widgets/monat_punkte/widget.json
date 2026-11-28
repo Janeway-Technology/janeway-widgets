@@ -1,0 +1,134 @@
+{
+  "format": 1,
+  "id": "monat_punkte",
+  "name": "Monat Punktraster",
+  "engine": 2,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "punktraster",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 0.9,
+          "quelle": "monat",
+          "breite": 0.86,
+          "hoehe": 0.86,
+          "stil": "ohne"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 100,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.5,
+          "y": 0.12,
+          "groesse": 0.08,
+          "format": "MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "mitte"
+        },
+        {
+          "typ": "punktraster",
+          "x": 0.5,
+          "y": 0.58,
+          "groesse": 0.8,
+          "quelle": "monat",
+          "breite": 0.86,
+          "hoehe": 0.74,
+          "stil": "ohne"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.3,
+          "groesse": 0.12,
+          "format": "MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.5,
+          "groesse": 0.08,
+          "format": "yyyy",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "punktraster",
+          "x": 0.7,
+          "y": 0.5,
+          "groesse": 0.9,
+          "quelle": "monat",
+          "breite": 0.5,
+          "hoehe": 0.88,
+          "stil": "ohne"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.1,
+          "groesse": 0.06,
+          "format": "MMMM",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.93,
+          "y": 0.1,
+          "groesse": 0.06,
+          "format": "yyyy",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "versalien": true,
+          "ausrichtung": "rechts"
+        },
+        {
+          "typ": "punktraster",
+          "x": 0.5,
+          "y": 0.55,
+          "groesse": 0.8,
+          "quelle": "monat",
+          "breite": 0.86,
+          "hoehe": 0.78
+        }
+      ]
+    }
+  ]
+}

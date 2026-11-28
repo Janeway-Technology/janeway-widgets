@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "id": "uhr_analog_rein",
-  "name": "Uhr analog, schlicht",
-  "engine": 1,
+  "id": "rechner",
+  "name": "Rechner",
+  "engine": 2,
   "stufen": [
     {
       "ab": {
@@ -11,12 +11,12 @@
       },
       "elemente": [
         {
-          "typ": "analog",
+          "typ": "rechner",
           "x": 0.5,
           "y": 0.5,
-          "groesse": 0.9,
-          "stil": "striche",
-          "farbe": "foreground"
+          "groesse": 1.0,
+          "breite": 1.0,
+          "hoehe": 1.0
         }
       ]
     }
