@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.1.7 · 2026-11-29
+## 0.1.8 · 2026-11-29
 
-Engine 5 (Jane on Android ab 0.4.34): `kalender_termine` (Monat mit Punkten an Tagen mit Terminen, dazu die nächsten Termine) und `rechner_rund` (runde Tasten, Anzeige in Nevan). Neue Felder: `monat.termine`, `aktion` (aufgaben: abhaken|stern|oeffnen, termine: oeffnen), `aufgaben.stern`, `rechner.stil` (flach|rund) und auf Gestaltungsebene `farben` (mono|akzent|farbig). `aufgaben_heute` und `kalender_heute` nutzen `aktion` und den Stern und brauchen jetzt Engine 5.
+Engine-5-Gestaltungen (0.1.7) vorerst zurückgenommen: Der gui-Renderer kennt Engine 5 noch nicht, und seine Tests lesen dieses Repo (gui main war für alle rot). Jane on Android ab 0.4.34 trägt sie eingebaut, dort fehlt nichts. Sie kommen zurück, sobald der Renderer sie kann.
 
 ## 0.1.6 · 2026-11-28
 

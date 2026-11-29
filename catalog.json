@@ -190,31 +190,15 @@
       "name": "Kalender Heute",
       "description": "Das Datum groß, daneben deine nächsten Termine aus Calendar.",
       "path": "widgets/kalender_heute",
-      "engine": 5,
-      "version": "1.1.0"
+      "engine": 4,
+      "version": "1.0.0"
     },
     {
       "id": "aufgaben_heute",
       "name": "Aufgaben",
       "description": "Wie viel offen ist, groß, und die nächsten Aufgaben aus Tasks.",
       "path": "widgets/aufgaben_heute",
-      "engine": 5,
-      "version": "1.1.0"
-    },
-    {
-      "id": "kalender_termine",
-      "name": "Kalender mit Terminen",
-      "description": "Der Monat mit Punkten an Tagen mit Terminen, darunter die nächsten Termine.",
-      "path": "widgets/kalender_termine",
-      "engine": 5,
-      "version": "1.0.0"
-    },
-    {
-      "id": "rechner_rund",
-      "name": "Rechner rund",
-      "description": "Runde Tasten in Theme-Farben, die Anzeige groß in Nevan oder Punkten.",
-      "path": "widgets/rechner_rund",
-      "engine": 5,
+      "engine": 4,
       "version": "1.0.0"
     }
   ]
