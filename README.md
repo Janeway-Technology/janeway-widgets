@@ -25,7 +25,8 @@ Widgets für den Startbildschirm, geliefert von Jane on Android (später Jane on
 | 2 | Widget-Engine, 14 Widgets ohne Kontodaten, Material deckend, transparent, Frosted Glass, Liquid Glass | fertig (0.4.29) |
 | 3 | Lesezugang per API-Schlüssel, Daten-Widgets für Calendar, Tasks, Weather, Contacts (6 Gestaltungen, Engine 3) | fertig (0.4.30) |
 | 4 | Neue Uhren, Kalender und Aufgaben, Schrift je Widget wählbar (Nevan oder Punkte, Engine 4) | fertig (0.4.33) |
-| 5 | Messenger | geplant |
+| 5 | Kalender mit Terminen, runder Rechner, Stern bei Aufgaben, Farbmodus je Widget (Engine 5) | fertig (0.4.34) |
+| 6 | Messenger | geplant |
 
 ## Widgets
 
@@ -58,6 +59,8 @@ Gestaltung „Nothing, aber Janeway“: Punktmatrix mit runden Punkten, Monochro
 | <img src="widgets/kalender/preview.png" width="120" alt="Kalender Monat"> | **Kalender Monat**<br>Der Monat mit allen Tagen, heute hervorgehoben, dazu das Datum groß. |
 | <img src="widgets/kalender_heute/preview.png" width="120" alt="Kalender Heute"> | **Kalender Heute**<br>Das Datum groß, daneben deine nächsten Termine aus Calendar. |
 | <img src="widgets/aufgaben_heute/preview.png" width="120" alt="Aufgaben"> | **Aufgaben**<br>Wie viel offen ist, groß, und die nächsten Aufgaben aus Tasks. |
+| <img src="widgets/kalender_termine/preview.png" width="120" alt="Kalender mit Terminen"> | **Kalender mit Terminen**<br>Der Monat mit Punkten an Tagen mit Terminen, darunter die nächsten Termine. |
+| <img src="widgets/rechner_rund/preview.png" width="120" alt="Rechner rund"> | **Rechner rund**<br>Runde Tasten in Theme-Farben, die Anzeige groß in Nevan oder Punkten. |
 
 Die Daten-Widgets enthalten nie Daten: Jane on holt sie mit dem Lesezugang der Person selbst, die Vorschaubilder zeigen erfundene Beispiele. Neu in Engine 3: Elemente `termine`, `aufgaben`, `wetter`, `favoriten` (Kasten aus `x`, `y`, `breite`, `hoehe`, `zeilen`, bei `wetter` `stil` `voll` oder `kompakt`).
 

@@ -2,7 +2,7 @@
   "format": 1,
   "id": "kalender_heute",
   "name": "Kalender Heute",
-  "engine": 4,
+  "engine": 5,
   "stufen": [
     {
       "ab": {
@@ -38,7 +38,8 @@
           "schrift": "nevan",
           "zeilen": 2,
           "breite": 0.84,
-          "hoehe": 0.5
+          "hoehe": 0.5,
+          "aktion": "oeffnen"
         }
       ]
     },
@@ -86,7 +87,8 @@
           "schrift": "nevan",
           "zeilen": 3,
           "breite": 0.58,
-          "hoehe": 0.78
+          "hoehe": 0.78,
+          "aktion": "oeffnen"
         }
       ]
     },
@@ -134,7 +136,8 @@
           "schrift": "nevan",
           "zeilen": 5,
           "breite": 0.86,
-          "hoehe": 0.62
+          "hoehe": 0.62,
+          "aktion": "oeffnen"
         }
       ]
     }

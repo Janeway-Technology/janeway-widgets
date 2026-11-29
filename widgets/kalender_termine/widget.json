@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "id": "kalender_termine",
+  "name": "Kalender mit Terminen",
+  "engine": 5,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.1,
+          "y": 0.22,
+          "groesse": 0.3,
+          "format": "d",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.9,
+          "y": 0.22,
+          "groesse": 0.11,
+          "format": "EEE",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "rechts"
+        },
+        {
+          "typ": "termine",
+          "x": 0.1,
+          "y": 0.44,
+          "groesse": 0.22,
+          "schrift": "nevan",
+          "zeilen": 2,
+          "breite": 0.84,
+          "hoehe": 0.5,
+          "aktion": "oeffnen"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 100
+      },
+      "elemente": [
+        {
+          "typ": "monat",
+          "x": 0.26,
+          "y": 0.5,
+          "groesse": 0.5,
+          "breite": 0.46,
+          "hoehe": 0.92,
+          "termine": true
+        },
+        {
+          "typ": "termine",
+          "x": 0.54,
+          "y": 0.14,
+          "groesse": 0.2,
+          "schrift": "nevan",
+          "zeilen": 3,
+          "breite": 0.42,
+          "hoehe": 0.74,
+          "aktion": "oeffnen"
+        }
+      ]
+    },
+    {
+      "ab": {
+        "breite": 220,
+        "hoehe": 220
+      },
+      "elemente": [
+        {
+          "typ": "datum",
+          "x": 0.07,
+          "y": 0.08,
+          "groesse": 0.08,
+          "format": "MMMM",
+          "schrift": "nevan",
+          "farbe": "foreground",
+          "ausrichtung": "links"
+        },
+        {
+          "typ": "datum",
+          "x": 0.93,
+          "y": 0.08,
+          "groesse": 0.06,
+          "format": "yyyy",
+          "schrift": "geist",
+          "farbe": "muted-foreground",
+          "ausrichtung": "rechts"
+        },
+        {
+          "typ": "monat",
+          "x": 0.5,
+          "y": 0.39,
+          "groesse": 0.5,
+          "breite": 0.86,
+          "hoehe": 0.52,
+          "termine": true
+        },
+        {
+          "typ": "termine",
+          "x": 0.07,
+          "y": 0.69,
+          "groesse": 0.095,
+          "schrift": "nevan",
+          "zeilen": 3,
+          "breite": 0.86,
+          "hoehe": 0.29,
+          "aktion": "oeffnen"
+        }
+      ]
+    }
+  ],
+  "farben": "akzent"
+}

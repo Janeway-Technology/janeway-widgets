@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "rechner_rund",
+  "name": "Rechner rund",
+  "engine": 5,
+  "stufen": [
+    {
+      "ab": {
+        "breite": 0,
+        "hoehe": 0
+      },
+      "elemente": [
+        {
+          "typ": "rechner",
+          "x": 0.5,
+          "y": 0.5,
+          "groesse": 1.0,
+          "breite": 1.0,
+          "hoehe": 1.0,
+          "stil": "rund",
+          "schrift": "nevan"
+        }
+      ]
+    }
+  ],
+  "farben": "akzent"
+}
